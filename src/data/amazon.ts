@@ -1,5 +1,4 @@
 import type { Destination } from '../types/tourism'
-import { unsplash } from './images'
 
 export const amazonDestinations: Destination[] = [
   {
@@ -11,7 +10,7 @@ export const amazonDestinations: Destination[] = [
     categories: ['Nature', 'Adventure'],
     shortSummary:
       'Scientists consider it one of the most biodiverse places on the planet: a vast, roadless rainforest of rivers, lagoons and giant trees.',
-    imageUrl: unsplash('1536147116438-62679a5e01f2'),
+    imageUrl: '/images/yasuni.jpg',
     overview: [
       'Yasuní is the largest protected area in mainland Ecuador and a UNESCO Biosphere Reserve. A single hectare of its forest contains more species of trees than the whole of the United States and Canada combined. Monkeys, jaguars, giant otters, hundreds of species of birds and thousands of insects live here, many of them still unknown to science.',
       'The park is also the ancestral territory of the Waorani people, and some groups in voluntary isolation still live deep inside the forest. In 2023, Ecuadorians voted in a national referendum to stop oil extraction in part of the park — a historic decision for the protection of the Amazon. If you travel here, you will understand why so many people consider this forest more valuable than the oil beneath it.',
@@ -69,7 +68,7 @@ export const amazonDestinations: Destination[] = [
     categories: ['Adventure', 'Culture'],
     shortSummary:
       'The easiest gateway to the Amazon and Ecuador’s white-water rafting capital, surrounded by Kichwa communities and cacao farms.',
-    imageUrl: unsplash('1542273917363-3b1817f69a2d'),
+    imageUrl: '/images/tena-napo.jpg',
     overview: [
       'Tena is a friendly town where the Andes meet the Amazon. It is only about four hours by bus from Quito, which makes it the most accessible jungle destination in the country. The surrounding forest is not as wild as Yasuní, but it is easier to explore on a short trip and offers a wonderful mix of nature, culture and adventure.',
       'Several fast rivers flow through the area, including the Jatunyacu, which becomes the great Napo River. Rafting here is one of the best experiences in South America. Many Kichwa communities welcome visitors, so you can learn how to make traditional chocolate, plant medicine and handicrafts. If you visited the nearby port of Misahuallí, you would also see the famous capuchin monkeys that walk freely around the main square.',
@@ -132,7 +131,7 @@ export const amazonDestinations: Destination[] = [
     categories: ['Nature', 'Culture'],
     shortSummary:
       'A flooded forest of blackwater lagoons where pink river dolphins, anacondas and hundreds of bird species live.',
-    imageUrl: unsplash('1586348943529-beaae6c28db9'),
+    imageUrl: '/images/cuyabeno.jpg',
     overview: [
       'Cuyabeno is very different from other parts of the Amazon. Here, the rivers are dark, almost black, because of the natural tannins from fallen leaves. During the rainy season, the water rises and floods the forest, creating a magical system of lagoons where the trees seem to grow out of a mirror.',
       'The reserve is home to pink river dolphins, caimans, sloths, ten species of monkeys and more than 500 species of birds. It is also the territory of the Siona, Siekopai and Cofán peoples, who still depend on the forest and rivers for their way of life. If you visit, you will travel almost everywhere by canoe, and every bend in the river may hide a new surprise.',

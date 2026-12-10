@@ -1,5 +1,4 @@
 import type { Destination } from '../types/tourism'
-import { unsplash } from './images'
 
 export const andesDestinations: Destination[] = [
   {
@@ -11,7 +10,7 @@ export const andesDestinations: Destination[] = [
     categories: ['Culture'],
     shortSummary:
       'One of the largest and best-preserved colonial centres in the Americas, full of baroque churches, plazas and hidden courtyards.',
-    imageUrl: unsplash('1518105779142-d975f22f1b0a'),
+    imageUrl: '/images/quito.jpg',
     overview: [
       'Quito sits in a long Andean valley at 2,850 metres above sea level, which makes it one of the highest capital cities in the world. In 1978, its historic centre became one of the first places ever declared a World Heritage Site by UNESCO. Walking through its narrow streets, you will find more than 40 churches and convents, elegant plazas and colourful houses with wooden balconies.',
       'The most impressive building is probably La Compañía de Jesús, a church whose interior is covered in gold leaf. Nearby, the Basílica del Voto Nacional is taller than any other church in the country, and instead of traditional gargoyles it has stone turtles, iguanas and armadillos. If you climb its towers in the late afternoon, you will see the whole city glowing between the volcanoes.',
@@ -79,7 +78,7 @@ export const andesDestinations: Destination[] = [
     categories: ['Adventure', 'Nature'],
     shortSummary:
       'Ecuador’s adventure capital, set in a green valley beneath an active volcano, famous for waterfalls, hot springs and adrenaline sports.',
-    imageUrl: unsplash('1433086966358-54859d0ed716'),
+    imageUrl: '/images/banos.jpg',
     overview: [
       'Baños de Agua Santa — “Baths of Holy Water” — is a small town at the foot of Tungurahua, one of the most active volcanoes in Ecuador. It lies between the cold highlands and the hot Amazon rainforest, so its climate is warmer and more humid than Quito’s. The town got its name from the natural thermal pools that the local people have used for centuries.',
       'Today, Baños is the most popular destination in the country for adventure sports. In a single day you can go canyoning, rafting, bungee jumping or zip-lining. If you prefer a slower pace, you can cycle along the Route of the Waterfalls, where more than ten waterfalls fall into the deep Pastaza River canyon, ending at the spectacular Pailón del Diablo.',
@@ -142,7 +141,7 @@ export const andesDestinations: Destination[] = [
     categories: ['Adventure', 'Nature'],
     shortSummary:
       'Home of Cotopaxi, one of the highest active volcanoes on Earth, with its perfect snow-covered cone rising above the wild páramo.',
-    imageUrl: unsplash('1589802829985-817e51171b92'),
+    imageUrl: '/images/cotopaxi.jpg',
     overview: [
       'At 5,897 metres, Cotopaxi is the second-highest mountain in Ecuador and one of the highest active volcanoes in the world. Its almost perfect cone, covered by a glacier, is visible from Quito on clear days. The national park around it protects the páramo, a high-altitude grassland where you can see wild horses, Andean foxes, deer and, if you are lucky, the Andean condor.',
       'The park is colder, windier and much more exposed than the cities of the valley. Most visitors drive to a parking area at around 4,600 metres and then hike up to the José Rivas Refuge at 4,864 metres. The walk is short but steep, and the thin air makes every step harder than you expect. Experienced climbers who want to reach the summit must start at midnight with a certified mountain guide.',

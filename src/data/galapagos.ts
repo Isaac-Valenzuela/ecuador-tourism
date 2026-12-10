@@ -1,5 +1,4 @@
 import type { Destination } from '../types/tourism'
-import { unsplash } from './images'
 
 export const galapagosDestinations: Destination[] = [
   {
@@ -11,7 +10,7 @@ export const galapagosDestinations: Destination[] = [
     categories: ['Nature', 'Culture'],
     shortSummary:
       'The busiest island of the archipelago, home to Puerto Ayora, the Charles Darwin Research Station and wild giant tortoises.',
-    imageUrl: unsplash('1437622368342-7a3d73a34c8f'),
+    imageUrl: '/images/santa-cruz.jpg',
     overview: [
       'Santa Cruz is located in the centre of the archipelago, and it is the island where most visitors begin their journey. Its main town, Puerto Ayora, is larger and busier than any other town in the Galápagos, with hotels, restaurants and a lively fish market where sea lions and pelicans wait patiently for scraps.',
       'Santa Cruz is also an excellent place to learn about conservation. At the Charles Darwin Research Station, scientists breed giant tortoises and protect species that were almost extinct. In the green highlands, you can walk among wild tortoises that weigh more than 200 kilograms. If you go to Tortuga Bay early in the morning, you will see marine iguanas sunbathing on one of the most beautiful white-sand beaches in the world.',
@@ -74,7 +73,7 @@ export const galapagosDestinations: Destination[] = [
     categories: ['Adventure', 'Nature'],
     shortSummary:
       'The largest island of the archipelago, formed by six volcanoes, with flamingos, penguins and one of the biggest calderas in the world.',
-    imageUrl: unsplash('1559128010-7c1ad6e1b6a5'),
+    imageUrl: '/images/isabela.jpg',
     overview: [
       'Isabela is by far the largest island in the Galápagos, larger than all the other islands combined. It was formed by the union of six volcanoes, and some of them are still among the most active on Earth. Even so, its only town, Puerto Villamil, is one of the quietest and most relaxing places in the archipelago, with sandy streets and a long, empty beach.',
       'Isabela is the best island for adventure. You can hike to the rim of Sierra Negra, a volcanic caldera about ten kilometres wide, or snorkel through the lava arches of Los Túneles with sea turtles, sea horses and white-tip reef sharks. It is also one of the few places in the world where you can see penguins and flamingos on the same day.',
@@ -137,7 +136,7 @@ export const galapagosDestinations: Destination[] = [
     categories: ['Nature', 'Adventure', 'Culture'],
     shortSummary:
       'The administrative capital of the Galápagos, where sea lions sleep on park benches and Darwin first stepped ashore in 1835.',
-    imageUrl: unsplash('1544551763-46a013bb70d5'),
+    imageUrl: '/images/san-cristobal.jpg',
     overview: [
       'San Cristóbal is the easternmost island of the archipelago and the place where Charles Darwin first landed in 1835. Its main town, Puerto Baquerizo Moreno, is the capital of the Galápagos province. It is smaller and calmer than Puerto Ayora, but it has a special charm: dozens of sea lions sleep on the beaches, boats and even the benches of the seafront promenade.',
       'The island is excellent for independent travellers, because many of its best beaches and trails can be visited without a tour. You can snorkel with turtles at Playa Mann, walk to the Darwin viewpoint at Cerro Tijeretas or relax at the beautiful bay of Puerto Chino. For divers, nearby Kicker Rock (León Dormido) is one of the most famous sites in the Galápagos, where you might swim with hammerhead and Galápagos sharks.',

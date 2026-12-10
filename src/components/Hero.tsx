@@ -8,8 +8,8 @@ export default function Hero() {
     <section id="top" className="relative isolate flex min-h-[100svh] flex-col bg-stone-900 text-stone-50">
       <SmartImage
         src={heroImage}
-        alt="Snow-capped Andean peaks glowing at sunrise"
-        fallbackLabel="The Andes"
+        alt="Snow-capped Chimborazo volcano rising above the páramo grasslands of the Ecuadorian Andes"
+        fallbackLabel="Chimborazo, Ecuador"
         loading="eager"
         className="absolute inset-0 -z-10 h-full w-full object-cover"
       />

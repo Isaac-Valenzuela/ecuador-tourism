@@ -1,5 +1,4 @@
 import type { Destination } from '../types/tourism'
-import { unsplash } from './images'
 
 export const coastDestinations: Destination[] = [
   {
@@ -11,7 +10,7 @@ export const coastDestinations: Destination[] = [
     categories: ['Nature', 'Adventure'],
     shortSummary:
       'A quiet fishing town and the gateway to Machalilla National Park, where humpback whales arrive every winter to give birth.',
-    imageUrl: unsplash('1568430462989-44163eb1752f'),
+    imageUrl: '/images/puerto-lopez.jpg',
     overview: [
       'Puerto López is a small, friendly fishing town on the southern coast of Manabí. Every morning, fishermen pull their colourful boats onto the sand and sell the day’s catch directly on the beach. The town is the main entrance to Machalilla National Park, which protects dry tropical forest, beautiful bays and one of the most important marine areas in the country.',
       'About 40 kilometres offshore lies Isla de la Plata, often called “the poor man’s Galápagos” because it is much cheaper and easier to reach than the real archipelago. On the island you can walk among nesting blue-footed boobies, frigatebirds and albatrosses. If you visit between June and September, you will almost certainly see humpback whales on the boat trip, because they travel thousands of kilometres from Antarctica to these warmer waters.',
@@ -74,7 +73,7 @@ export const coastDestinations: Destination[] = [
     categories: ['Adventure', 'Culture'],
     shortSummary:
       'Ecuador’s most famous surf town, with consistent waves, bamboo houses, live music and an international, laid-back atmosphere.',
-    imageUrl: unsplash('1559827260-dc66d52bef19'),
+    imageUrl: '/images/montanita.jpg',
     overview: [
       'Montañita began as a tiny fishing village, but today it is probably the most cosmopolitan town on the Ecuadorian coast. Surfers from all over the world come here for its powerful right-hand point break, and many of them never leave. The streets are full of bamboo hostels, small cafés, handicraft stalls and restaurants that serve food from Argentina, Israel, Italy and, of course, Ecuador.',
       'Montañita is livelier than any other beach town in the country, especially at night and during Carnival, when it hosts an international surf competition. However, the town also has a calmer side. If you walk ten minutes north to La Punta in the early morning, you will find quiet sand, surf schools and pelicans flying low over the waves.',
@@ -137,7 +136,7 @@ export const coastDestinations: Destination[] = [
     categories: ['Nature', 'Adventure'],
     shortSummary:
       'A peaceful village of palm trees, mangroves and long, empty beaches in the greener and more humid north of the coast.',
-    imageUrl: unsplash('1506953823976-52e1fdc0149a'),
+    imageUrl: '/images/mompiche.jpg',
     overview: [
       'Mompiche is a small village in the province of Esmeraldas, surrounded by tropical forest, mangroves and seven kilometres of grey sand. It is greener, wetter and much less developed than the beaches further south. There are no high-rise hotels here, only simple wooden cabins, hammocks and restaurants run by local families.',
       'Esmeraldas is the centre of Afro-Ecuadorian culture, and you can feel it in the food, the music and the warm hospitality of its people. Surfers know Mompiche for one of the longest left-hand waves in the country, but even if you never stand on a surfboard, you will enjoy the slow rhythm of village life, the sunsets and the nearby black-sand beach of Portete.',

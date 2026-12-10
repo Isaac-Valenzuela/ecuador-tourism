@@ -55,16 +55,16 @@ export default function Footer({ onSelectRegion }: FooterProps) {
 
         <div className="mt-12 flex flex-col gap-4 border-t border-stone-800 pt-6 text-xs text-stone-500 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            Photography from{' '}
+            Photography by Wikimedia Commons contributors (
             <a
-              href="https://unsplash.com"
+              href="/images/CREDITS.md"
               target="_blank"
               rel="noreferrer"
               className="underline underline-offset-2 hover:text-stone-300"
             >
-              Unsplash
+              full credits and licences
             </a>
-            . Some images are illustrative. Prices and rules may change — always check official
+            ). Prices and rules may change — always check official
             sources before you travel.
           </p>
           <a
